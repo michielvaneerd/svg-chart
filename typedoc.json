@@ -1,0 +1,26 @@
+{
+    "$schema": "https://typedoc.org/schema.json",
+    "name": "SvgChart API",
+    // "entryPoints": [
+    //     "src/svg.ts",
+    //     "src/config.ts",
+    // ],
+    "entryPoints": ["./src", "./src/charts"],
+    "out": "docs/api",
+    // "navigation": {
+    //     "includeCategories": false,
+    //     "includeGroups": false
+    // },
+    //"categorizeByGroup": false,
+    "navigationLinks": {
+        "GitHub": "https://github.com/michielvaneerd/SvgChart",
+        "Website": "https://michielvaneerd.github.io/SvgChart/"
+    },
+    // "sidebarLinks": {
+    //     "API": "https://typedoc.org/api"
+    // },
+    "sort": ["kind"],
+    "customCss": "my-typedoc.css"
+    //"excludePrivate": true
+    //"entryPointStrategy": "expand"
+}

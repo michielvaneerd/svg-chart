@@ -1,0 +1,305 @@
+<!doctype html>
+<html dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css">
+    <link rel="stylesheet" type="text/css" href="./app_svg.css">
+</head>
+
+<body>
+
+    <div id="toc"></div>
+
+    <div id="mainContent">
+
+        <h1>SvgChart</h1>
+
+        <p>SVG Chart library. Below you'll find some examples and for details see the <a
+                href="./doc.html">documentation</a> page.</p>
+
+        <h2>Examples</h2>
+
+        <h3>Basic line chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicLineRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicLinePngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicLine" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicLine" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicLine" data-toggle="data">Data</button>
+                    <button data-target-id="chartBasicLine" data-toggle="data-csv">Data CSV</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicLine"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicLineCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicLineCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <textarea class="chartCodeData my-hidden" id="chartBasicLineCodeDataCsv">,mon,tue,wed,thu,fri,sat,sun
+train,45,98,45,45,56,67,89
+car,55,4,7,6,8,9,0</textarea>
+            </div>
+        </div>
+
+        <h3>Basic line chart dark</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicLineDarkRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicLineDarkPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicLineDark" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicLineDark" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicLineDark" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicLineDark"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicLineDarkCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicLineDarkCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+        </div>
+
+        <h3>Basic line chart many values</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicLineBigRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicLineBigPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicLineBig" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicLineBig" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicLineBig" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicLineBig"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicLineBigCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicLineBigCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+        </div>
+
+        <h3>Basic bar chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicBarRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicBarPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicBar" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicBar" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicBar" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicBar"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicBarCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicBarCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+        </div>
+
+        <h3>Stacked bar chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartStackedBarRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartStackedBarPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartStackedBar" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartStackedBar" data-toggle="config">Config</button>
+                    <button data-target-id="chartStackedBar" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartStackedBar"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartStackedBarCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartStackedBarCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+        </div>
+
+        <h3>Bar and line chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBarAndLineRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBarAndLinePngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBarAndLine" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBarAndLine" data-toggle="config">Config</button>
+                    <button data-target-id="chartBarAndLine" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBarAndLine"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBarAndLineCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBarAndLineCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+        </div>
+
+        <h3>Basic pie chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicPieRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicPiePngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicPie" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicPie" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicPie" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicPie"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicPieCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicPieCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+        </div>
+
+
+        <h3>Basic donut chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicDonutRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicDonutPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicDonut" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicDonut" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicDonut" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicDonut"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicDonutCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicDonutCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+
+        </div>
+
+        <h3>Basic radar chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicRadarRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicRadarPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicRadar" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicRadar" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicRadar" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicRadar"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicRadarCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicRadarCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+
+        </div>
+
+        <h3>Basic bubble chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartBasicBubbleRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartBasicBubblePngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartBasicBubble" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartBasicBubble" data-toggle="config">Config</button>
+                    <button data-target-id="chartBasicBubble" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartBasicBubble"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartBasicBubbleCodeConfig"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartBasicBubbleCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+
+        </div>
+
+        <h3>Custom chart</h3>
+        <p id="chartCustomCodeInfo">...</p>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartCustomRandomDataButton">Update data</button>
+                    <button class="chartToolsButton" id="chartCustomPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartCustom" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartCustom" data-toggle="config">Config</button>
+                    <button data-target-id="chartCustom" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartCustom"></div>
+                <pre class="chartCodeConfig my-hidden"
+                    id="chartCustomCodeConfig"><button class="my-copy-button">Copy</button><code class="language-javascript"></code></pre>
+                <pre class="chartCodeData my-hidden"
+                    id="chartCustomCodeData"><button class="my-copy-button">Copy</button><code class="language-json"></code></pre>
+            </div>
+        </div>
+
+        <h3>Dynamic chart</h3>
+        <div class="chartRow">
+            <div class="chartTools">
+                <div>
+                    <button class="chartToolsButton" id="chartDynamicExecuteButton">Execute chart</button>
+                    <button class="chartToolsButton" id="chartDynamicPngButton">Download</button>
+                </div>
+                <div>
+                    <button class="my-active-tab" data-target-id="chartDynamic" data-toggle="chart">Chart</button>
+                    <button data-target-id="chartDynamic" data-toggle="config">Config</button>
+                    <button data-target-id="chartDynamic" data-toggle="data">Data</button>
+                </div>
+            </div>
+            <div class="chartDivsWrapper">
+                <div class="chartDiv" id="chartDynamic"></div>
+                <textarea class="chartCodeConfig my-hidden" id="chartDynamicCodeConfig"></textarea>
+                <textarea class="chartCodeData my-hidden" id="chartDynamicCodeData"></textarea>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <!--<script type="module" src="./svgchart/svg.js"></script>-->
+    <!--<script src="./bundle-prod.js"></script>-->
+    <script src="./bundle-dev.js"></script>
+    <!--<script type="module" src="./app_svg.js"></script>-->
+</body>
+
+</html>
